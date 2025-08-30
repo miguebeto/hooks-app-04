@@ -1,4 +1,4 @@
-import { useTraffictLightWithHook } from "./TraffictLightWithHook";
+import { useTraffictLightWithHook } from "../hooks/useTraffictLight";
 
 export const TraffictLightWithEffect = () => {
 
