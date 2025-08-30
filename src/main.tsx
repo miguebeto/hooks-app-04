@@ -1,10 +1,12 @@
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
 import './index.css'
-import App from './App.tsx'
+import { TraffictLightWithEffect } from './02-useEffect/TraffictLightWithEffect'
+import { PokemonPage } from './03-examples/PokemonPage'
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
-    <App />
+    {/* <TraffictLightWithEffect /> */}
+    <PokemonPage />
   </StrictMode>,
 )
